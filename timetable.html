@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Timetable</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="timetable.css">
+</head>
+<body>
+
+    <!-- Red framing outer wrapper matching image_8b4826.png -->
+    <div class="outer-frame">
+        <div class="timetable-grid">
+            
+            <!-- ====== HEADER ROW ====== -->
+            <div class="grid-header time-corner"></div>
+            <div class="grid-header">MONDAY</div>
+            <div class="grid-header">TUESDAY</div>
+            <div class="grid-header">WEDNESDAY</div>
+            <div class="grid-header">THURSDAY</div>
+            <div class="grid-header">FRIDAY</div>
+
+            <!-- ====== TIME SLOTS & ROW BACKGROUNDS ====== -->
+            <!-- 8.30 - 10.00 Row -->
+            <div class="time-cell">8.30</div>
+            <div class="slot-cell row-light"></div>
+            <div class="slot-cell row-light"></div>
+            <div class="slot-cell row-light"></div>
+            <div class="slot-cell row-light"></div>
+            <div class="slot-cell row-light"></div>
+
+            <!-- 10.00 - 11.30 Row -->
+            <div class="time-cell">10.00</div>
+            <div class="slot-cell row-dark"></div>
+            <div class="slot-cell row-dark"></div>
+            <div class="slot-cell row-dark"></div>
+            <div class="slot-cell row-dark"></div>
+            <div class="slot-cell row-dark"></div>
+
+            <!-- 11.30 - 12.00 Row -->
+            <div class="time-cell">11.30</div>
+            <div class="slot-cell row-light"></div>
+            <div class="slot-cell row-light"></div>
+            <div class="slot-cell row-light"></div>
+            <div class="slot-cell row-light"></div>
+            <div class="slot-cell row-light"></div>
+
+            <!-- 12.00 - 13.30 Row (Lunch/Break) -->
+            <div class="time-cell">12.00</div>
+            <div class="slot-cell row-dark"></div>
+            <div class="slot-cell row-dark"></div>
+            <div class="slot-cell row-dark"></div>
+            <div class="slot-cell row-dark"></div>
+            <div class="slot-cell row-dark"></div>
+
+            <!-- 13.30 - 15.00 Row -->
+            <div class="time-cell">13.30</div>
+            <div class="slot-cell row-light"></div>
+            <div class="slot-cell row-light"></div>
+            <div class="slot-cell row-light"></div>
+            <div class="slot-cell row-light"></div>
+            <div class="slot-cell row-light"></div>
+
+            <!-- 15.00 - 17.00 Row -->
+            <div class="time-cell">15.00</div>
+            <div class="slot-cell row-dark"></div>
+            <div class="slot-cell row-dark"></div>
+            <div class="slot-cell row-dark"></div>
+            <div class="slot-cell row-dark"></div>
+            <div class="slot-cell row-dark"></div>
+
+
+            <!-- ====== COLOURED SCHEDULE BLOCKS (OVERLAYS) ====== -->
+            
+            <!-- MONDAY: Cloud Computing (1.30 to 5.00) -->
+            <div class="class-block block-blue" style="grid-column: 2; grid-row: 6 / span 2;">
+                Cloud Computing<br>1:30 PM - 5:00 PM
+            </div>
+
+            <!-- THURSDAY: Web Programming (1.30 to 5.00) -->
+            <div class="class-block block-orange" style="grid-column: 5; grid-row: 6 / span 2;">
+                Web Programming<br>1:30 PM - 5:00 PM
+            </div>
+
+            <!-- FRIDAY Morning: Business Portfolio (8.30 to 12.00) -->
+            <div class="class-block block-purple" style="grid-column: 6; grid-row: 2 / span 3;">
+                Business Portfolio<br>8:30 AM - 12:00 PM
+            </div>
+
+            <!-- FRIDAY Afternoon: Ethics and Professional Practice (2.00 to 5.00) -->
+            <div class="class-block block-green" style="grid-column: 6; grid-row: 6 / span 2;">
+                Ethics &amp; Professional Practice<br>2:00 PM - 5:00 PM
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Navigation Back Button Link -->
+    <div style="text-align: center; margin-top: 20px;">
+        <a href="index.html" style="color: white; text-decoration: none; font-family: sans-serif; font-weight: bold; background: #2c3e50; padding: 10px 20px; border-radius: 4px; display: inline-block;">
+            <i class="fa-solid fa-arrow-left"></i> Back to Resume
+        </a>
+    </div>
+
+</body>
+</html>
