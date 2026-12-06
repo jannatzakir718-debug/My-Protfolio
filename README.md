@@ -19,9 +19,6 @@ This portfolio showcases my technical skills, academic background, projects, and
 
 ## Featured Projects
 
-### Visitor Detection System
-An IoT-based visitor detection system using ESP32-CAM and TinyML, with mobile notifications and cloud integration.
-
 ### Smart Irrigation System
 An automated plant monitoring and watering system using ESP32 and soil moisture sensors.
 
